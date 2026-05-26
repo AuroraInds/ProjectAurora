@@ -1,0 +1,148 @@
+@import url("https://fonts.cdnfonts.com/css/cgf-locust-resistance");
+@import url("https://fonts.googleapis.com/css2?family=Black+Ops+One&display=swap");
+:root {
+  --twilight-gradient: linear-gradient(to bottom, #ff8a00, #da1b60);
+  --accent-color: 223, 208, 165;
+  --ultra-rare: linear-gradient(
+      135deg,
+      hsla(87, 100%, 89%, 1) 0%,
+      hsla(87, 100%, 89%, 1) 19%,
+      hsla(177, 86%, 63%, 1) 55%,
+      hsla(276, 100%, 87%, 1) 84%
+    )
+    1;
+  --primary: #20a0ba;
+  --dark: #001529;
+  --light: #a6adb4;
+  --dark-bg: radial-gradient(ellipse at bottom, #1b2735 0%, #090a0f 100%);
+  --link: #ffa500;
+  --link-hover: #ff4400;
+  --white: #ceced1;
+  --pure-white: #fff;
+  --debug-bg: #212529a0;
+}
+
+/* ============================================= */
+/* debug css code */
+
+/* background: #212529a0; */
+
+/* ============================================= */
+/* container */
+
+.container-1 {
+  margin: 0 auto;
+  max-width: 900px;
+  width: 100%;
+  /* background: #212529a0; */
+  min-height: 100vh;
+}
+.container-2 {
+  margin: 0 auto;
+  max-width: 1300px;
+  width: 100%;
+  /* background: #212529a0; */
+  min-height: 100vh;
+}
+
+/* ============================================= */
+/* text */
+
+.rainbow-text {
+  background: linear-gradient(
+    135deg,
+    hsla(87, 100%, 89%, 1) 0%,
+    hsla(87, 100%, 89%, 1) 19%,
+    hsla(177, 86%, 63%, 1) 55%,
+    hsla(276, 100%, 87%, 1) 84%
+  ) !important;
+  background-clip: text !important;
+  color: transparent !important;
+}
+.twotone-text {
+  /* background: linear-gradient(to bottom, #C8DEF4 50%, #20a0ba 50%) !important; */
+  background: linear-gradient(
+    to bottom,
+    rgba(200, 222, 244, 1) 48%,
+    rgba(32, 160, 186, 1) 53%
+  ) !important;
+  background-clip: text !important;
+  color: transparent !important;
+  -webkit-background-clip: text !important;
+}
+.a,
+.a-link {
+  color: var(--link) !important;
+}
+.a-link:hover {
+  color: var(--link-hover);
+  cursor: pointer;
+}
+.white {
+  color: var(--white) !important;
+}
+.text-outline {
+  filter: drop-shadow(1px 0px 0px black) drop-shadow(-1px 0px 0px black)
+    drop-shadow(0px 1px 0px black) drop-shadow(0px -1px 0px black);
+}
+.text-outline-lite {
+  filter: drop-shadow(0.5px 0px 0px black) drop-shadow(-0.5px 0px 0px black)
+    drop-shadow(0px 0.5px 0px black) drop-shadow(0px -0.5px 0px black);
+}
+.text-outline-00 {
+  color: #fff;
+  -webkit-text-fill-color: white;
+  -webkit-text-stroke-width: 1px;
+  -webkit-text-stroke-color: black;
+}
+.text-outline-0 {
+  -webkit-text-stroke: 1px black;
+}
+.text-outline-1 {
+  filter: drop-shadow(1px 0px 0px black) drop-shadow(-1px 0px 0px black);
+  /* drop-shadow(0px 1px 0px black) */
+  /* drop-shadow(0px -1px 0px black); */
+}
+.text-outline-2 {
+  filter: drop-shadow(1px 0px 0px black) /* drop-shadow(-1px 0px 0px black) */
+    drop-shadow(0px 1px 0px black);
+  /* drop-shadow(0px -1px 0px black); */
+}
+
+/* ============================================= */
+/* tailwind at home */
+/* utils TEXT */
+.bold {
+  font-weight: bold;
+}
+.underline {
+  text-decoration: underline;
+}
+/* utils MARGIN */
+.vertical-mg-10 {
+  margin-top: 10px;
+  margin-bottom: 10px;
+}
+.vertical-mg-20 {
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
+.vertical-mg-30 {
+  margin-top: 30px;
+  margin-bottom: 30px;
+}
+
+/* =========================================== */
+/* ant design component style */
+.card-head-bgimg .ant-card-head {
+  background-image: url("../assets/bg/bg.webp");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+.card-head-bgimg .ant-card-head-title {
+  color: var(--pure-white);
+  font-weight: bold;
+  font-size: large;
+  text-shadow: 2px 2px 4px #000000;
+}

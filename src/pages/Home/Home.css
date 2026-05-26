@@ -1,0 +1,59 @@
+/* =========================================== */
+/* text */
+.home-title {
+  font-family: "CGF Locust Resistance", sans-serif;
+  /* font-family: "Black Ops One", sans-serif; */
+  /* font-size: clamp(1.6rem, 2.5vw, 4rem) !important; */
+  margin-bottom: 2px !important;
+  filter: drop-shadow(1px 0px 0px black) drop-shadow(-1px 0px 0px black)
+    drop-shadow(0px 1px 0px black) drop-shadow(0px -1px 0px black);
+  background: linear-gradient(
+    135deg,
+    hsla(87, 100%, 89%, 1) 0%,
+    hsla(87, 100%, 89%, 1) 19%,
+    hsla(177, 86%, 63%, 1) 55%,
+    hsla(276, 100%, 87%, 1) 84%
+  ) !important;
+  background-clip: text !important;
+  color: transparent !important;
+}
+.home-subtitle {
+  color: var(--pure-white) !important;
+  margin-top: 2px !important;
+  text-align: center;
+}
+
+/* =========================================== */
+/* hero */
+.home-hero {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 80vh;
+  position: relative;
+  z-index: 1;
+}
+/* wrap for image in background using ::after */
+.hero-wrap {
+  position: relative;
+  z-index: 1;
+}
+
+/* .hero-wrap::after{
+  position: absolute;
+  content: "";
+  z-index: -1;
+  background-image: url('../../assets/logo/alogo.webp');
+  background-size: contain;
+  background-position: center;
+  background-repeat: no-repeat;
+  bottom: 0%;
+  right: 50%;
+  width: 12rem;
+  height: 12rem;
+  opacity: 0.6;
+} */
+
+/* =========================================== */
+/* ant design component style */

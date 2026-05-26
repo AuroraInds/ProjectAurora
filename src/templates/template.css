@@ -1,0 +1,78 @@
+@media (max-width: 540px) {
+  .content {
+    margin-left: 0%;
+  }
+  .footer-title {
+    padding-left: 0%;
+  }
+  .header {
+    padding: 0 4px !important;
+  }
+}
+
+.header {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  padding: 0 24px;
+  z-index: 1;
+  line-height: 0;
+  position: relative;
+}
+
+.content {
+  padding: 6px;
+  min-height: 100vh;
+  margin: 0;
+  z-index: 0;
+  position: relative;
+  overflow-x: hidden;
+  overflow-y: auto;
+}
+
+.footer {
+  background: var(--dark);
+  padding: 0.8rem;
+  z-index: 0;
+  position: relative;
+}
+
+.logo {
+  margin: 30px 0;
+}
+
+.header-menu {
+  line-height: 3rem !important;
+}
+.header-menu .ant-menu-item-selected {
+  border-radius: 1rem !important;
+}
+.header-menu .ant-menu-item {
+  border-radius: 1rem !important;
+}
+.header-icon {
+  font-size: 1rem !important;
+}
+
+.menu-bar {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  font-weight: 500;
+}
+
+.drawer .ant-drawer-content {
+  background: var(--dark) !important;
+}
+.drawer .ant-drawer-header {
+  border-bottom: none;
+  background: var(--dark);
+}
+.drawer .ant-drawer-body {
+  padding: 0px;
+  background: var(--dark);
+}
+
+.theme-btn {
+  color: var(--light);
+}
